@@ -3,6 +3,6 @@ Check for the following when uploading your UCP:
 
 1. All areas are filled out. (UCP Name, UCP Description, ect.)
 2. Make sure your UCP is UNZIPPED and does not exceed 2GB.
-3. Ensure your picture selected is 16:9, is at least 512x288, and is no larger then 8MB
+3. Ensure your picture selected is at least 512x288 and is no larger then 8MB (It's recommended you upload an image that has an aspect ratio of 1:1)
 4. Ensure your logged in inside of the app.
 5. Ensure your computer is on internet.
