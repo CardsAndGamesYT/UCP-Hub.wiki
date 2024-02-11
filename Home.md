@@ -1,3 +1,3 @@
-Welcome to the UCP-Hub wiki!
+# Welcome to the UCP-Hub wiki!
 
 # FAQ:
