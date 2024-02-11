@@ -29,3 +29,7 @@ A: Yes, there's 2 ways to do this. You can set the visibility of the package in 
 Q: Someone else uploaded my package! Can I have it taken down?
 
 A: Yes! Please contact me on Discord and let me know, I can take care of it.
+***
+Q: Can I follow development?
+
+A: Yes, development can be followed on the [Trello](https://trello.com/b/qkXIb2EE/ucp-hub) board.
