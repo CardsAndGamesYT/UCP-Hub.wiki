@@ -33,3 +33,7 @@ A: Yes! Please contact me on Discord and let me know, I can take care of it.
 Q: Can I follow development?
 
 A: Yes, development can be followed on the [Trello](https://trello.com/b/qkXIb2EE/ucp-hub) board.
+***
+Q: Does the UCP Hub host the package files?
+
+A: Yes however I recommend you also upload your package somewhere else like GitHub for people who do not wish to use the UCP Hub.
