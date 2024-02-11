@@ -22,3 +22,10 @@ Q: How often do I need to login?
 
 A: As long as you never logout, you will stay loggedin for up to a year. After a year the ModIO API will expire your session and require you to login again.
 ***
+Q: Can I remove my package after its been uploaded?
+
+A: Yes, there's 2 ways to do this. You can set the visibility of the package in the app to `Privet` OR go to the UCP Hub's ModIO page [here](https://mod.io/g/ucp-hub) and remove it.
+***
+Q: Someone else uploaded my package! Can I have it taken down?
+
+A: Yes! Please contact me on Discord and let me know, I can take care of it.
