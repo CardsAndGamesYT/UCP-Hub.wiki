@@ -12,7 +12,7 @@ A: As long as your the uploader of the UCP, you will have the option to `Edit` i
 ***
 Q: Do I need an account to use this? How do I make one?
 
-A: Yes, you will need a Mod.IO account. On the `Login` page, in the bottom left, there's a button that will redirect you to the Mod.IO website where you can make an account or click this [link](https://www.mod.io) to make one. (Hopefully in the future if I can get the UCP Hub on Steam users will no longer need to make an account. It will be made automatically through Steam)
+A: Wile technically yes you do, users without a ModIO account will have one automatically created when logging in inside the UCP Hub. It is still recommended however you make a ModIO account [(here)](https://mod.io/g) so you can set things like your Username.
 ***
 Q: Can I change the install location of the packages? How do I do it?
 
