@@ -12,7 +12,7 @@ A: As long as your the uploader of the UCP, you will have the option to `Edit` i
 ***
 Q: Do I need an account to use this? How do I make one?
 
-A: Wile technically yes you do, users without a ModIO account will have one automatically created when logging in inside the UCP Hub. It is still recommended however you make a ModIO account [(here)](https://mod.io/g) so you can set things like your Username.
+A: Wile technically yes you do, users without a ModIO account will have one automatically created when logging in inside the UCP Hub. Once automatically created you will be able to authenticate your account at [(Mod.io)](https://mod.io/g). This will allow you to set things like your Username and upload packages from outside the UCP Hub.
 ***
 Q: Can I change the install location of the packages? How do I do it?
 
