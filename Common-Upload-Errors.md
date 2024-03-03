@@ -7,3 +7,4 @@ Check for the following when uploading your UCP:
 4. Ensure your not uploading an already existing file. (updating a package will work but if the package is exactly the same as another, the upload will be blocked)
 5. Ensure your logged in inside of the app.
 6. Ensure your computer is on internet.
+7. Make sure your description is not too long
