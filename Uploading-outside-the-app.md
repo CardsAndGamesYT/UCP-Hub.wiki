@@ -1,1 +1,0 @@
-The following is how to upload outside of the UCP Hub app.
