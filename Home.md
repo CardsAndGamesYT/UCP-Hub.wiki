@@ -24,7 +24,7 @@ A: As long as you never logout, you will stay logged in for up to a year. After 
 ***
 Q: Can I remove my package after its been uploaded?
 
-A: Yes, there's 2 ways to do this. You can set the visibility of the package in the app by clicking `Edit` and enabling !!!(UPDATE THIS LATER)!!! OR go to the UCP Hub's ModIO page [here](https://mod.io/g/ucp-hub) and remove it.
+A: Yes, there's 2 ways to do this. You can set the visibility of the package in the app by clicking `Edit` and enabling `Hide from other users` OR you can contact me on discord and prove that you own the UCP and I can remove it from the UCP Hub.
 ***
 Q: Someone else uploaded my package! Can I have it taken down?
 
